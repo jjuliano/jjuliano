@@ -27,6 +27,10 @@
 | [bato](https://github.com/jjuliano/bato) | A programming language in Filipino |
 | [markdown-ui](https://github.com/jjuliano/markdown-ui) | Write UI in Markdown syntax |
 | [kubernetes-for-all-scripts](https://github.com/jjuliano/kubernetes-for-all-scripts) | Companion scripts for the book *Kubernetes for All* |
+| [easy-lang](https://github.com/jjuliano/easy-lang) | Interpreter for Easy, the teaching notation from Evangel Quiwa's *Data Structures* |
+| [practical.org.el](https://github.com/jjuliano/practical.org.el) | All-in-one Emacs workflow: GTD, time and habit tracking, Zettelkasten |
+| [sensible.emacs.d](https://github.com/jjuliano/sensible.emacs.d) | Minimal, sensible vanilla Emacs configuration |
+| Emacs packages on MELPA | [org-simple-timeline](https://github.com/jjuliano/org-simple-timeline), [prettier-rc-emacs](https://github.com/jjuliano/prettier-rc-emacs), [eslint-rc-emacs](https://github.com/jjuliano/eslint-rc-emacs) |
 
 ## Tech
 

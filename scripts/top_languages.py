@@ -12,7 +12,7 @@ import sys
 from collections import Counter
 
 OWNERS = [("users", "jjuliano"), ("orgs", "kdeps")]
-TOP_N = 8
+TOP_N = 10
 OUT = os.environ.get("OUT", "assets/top-languages.svg")
 
 # Generated or vendored blobs that would distort the totals.
@@ -26,7 +26,7 @@ COLORS = {
     "Go": "#00ADD8", "Ruby": "#701516", "TypeScript": "#3178c6", "Python": "#3572A5",
     "JavaScript": "#f1e05a", "HTML": "#e34c26", "CSS": "#663399", "Emacs Lisp": "#c065db",
     "Shell": "#89e051", "Pkl": "#6b4fbb", "C": "#555555", "Jinja": "#a52a22",
-    "PowerShell": "#012456", "Go Template": "#00ADD8",
+    "PowerShell": "#012456", "Emacs Lisp": "#c065db", "Go Template": "#00ADD8",
 }
 
 

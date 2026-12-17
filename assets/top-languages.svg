@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="185" viewBox="0 0 300 185" role="img" aria-label="Most used languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="210" viewBox="0 0 300 210" role="img" aria-label="Most used languages">
 <title>Most Used Languages (jjuliano + kdeps)</title>
-<desc>Go 78.71%, TypeScript 4.45%, Pkl 3.91%, Python 3.16%, JavaScript 2.41%, Ruby 2.39%, HTML 2.38%, Shell 1.10%</desc>
+<desc>Go 78.71%, TypeScript 4.45%, Pkl 3.91%, Python 3.16%, JavaScript 2.41%, Ruby 2.39%, HTML 2.38%, Shell 1.10%, Emacs Lisp 1.00%, Jinja 0.13%</desc>
 <style>.header{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#2f80ed}.lang-name{font:400 11px 'Segoe UI',Ubuntu,Sans-Serif;fill:#434d58}</style>
-<rect x="0.5" y="0.5" width="299" height="184" rx="4.5" fill="#fffefe" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="299" height="209" rx="4.5" fill="#fffefe" stroke="#d0d7de"/>
 <text x="25" y="35" class="header">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="250" height="8" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
@@ -14,7 +14,9 @@
 <rect x="256.62" y="55" width="5.98" height="8" fill="#701516"/>
 <rect x="262.60" y="55" width="5.94" height="8" fill="#e34c26"/>
 <rect x="268.54" y="55" width="2.75" height="8" fill="#89e051"/>
-<rect x="271.29" y="55" width="3.71" height="8" fill="#d0d7de"/>
+<rect x="271.29" y="55" width="2.50" height="8" fill="#c065db"/>
+<rect x="273.79" y="55" width="0.33" height="8" fill="#a52a22"/>
+<rect x="274.12" y="55" width="0.88" height="8" fill="#d0d7de"/>
 </g>
 <circle cx="30" cy="86" r="5" fill="#00ADD8"/>
 <text x="40" y="90" class="lang-name">Go 78.71%</text>
@@ -24,12 +26,16 @@
 <text x="40" y="140" class="lang-name">Pkl 3.91%</text>
 <circle cx="30" cy="161" r="5" fill="#3572A5"/>
 <text x="40" y="165" class="lang-name">Python 3.16%</text>
-<circle cx="170" cy="86" r="5" fill="#f1e05a"/>
-<text x="180" y="90" class="lang-name">JavaScript 2.41%</text>
-<circle cx="170" cy="111" r="5" fill="#701516"/>
-<text x="180" y="115" class="lang-name">Ruby 2.39%</text>
-<circle cx="170" cy="136" r="5" fill="#e34c26"/>
-<text x="180" y="140" class="lang-name">HTML 2.38%</text>
-<circle cx="170" cy="161" r="5" fill="#89e051"/>
-<text x="180" y="165" class="lang-name">Shell 1.10%</text>
+<circle cx="30" cy="186" r="5" fill="#f1e05a"/>
+<text x="40" y="190" class="lang-name">JavaScript 2.41%</text>
+<circle cx="170" cy="86" r="5" fill="#701516"/>
+<text x="180" y="90" class="lang-name">Ruby 2.39%</text>
+<circle cx="170" cy="111" r="5" fill="#e34c26"/>
+<text x="180" y="115" class="lang-name">HTML 2.38%</text>
+<circle cx="170" cy="136" r="5" fill="#89e051"/>
+<text x="180" y="140" class="lang-name">Shell 1.10%</text>
+<circle cx="170" cy="161" r="5" fill="#c065db"/>
+<text x="180" y="165" class="lang-name">Emacs Lisp 1.00%</text>
+<circle cx="170" cy="186" r="5" fill="#a52a22"/>
+<text x="180" y="190" class="lang-name">Jinja 0.13%</text>
 </svg>
