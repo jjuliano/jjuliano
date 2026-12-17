@@ -1,25 +1,56 @@
-# Joel Bryan Juliano
+<h1 align="center">Joel Bryan Juliano</h1>
 
-**Forward Deployed Engineer building secure, large-scale platforms and payments, now focused on AI infrastructure.**
+<p align="center"><b>Forward Deployed Engineer · Security · AI Infrastructure</b></p>
 
-20+ years in Linux systems, infrastructure automation, cloud and security. The roles I'm proudest of:
+<p align="center">
+  <a href="https://kdeps.com"><img src="https://img.shields.io/badge/kdeps-kdeps.com-1F3A5F?style=flat-square" alt="kdeps.com"></a>
+  <a href="https://leanpub.com/u/jjuliano"><img src="https://img.shields.io/badge/Leanpub-14%20books-0A7BBB?style=flat-square&logo=leanpub&logoColor=white" alt="14 books on Leanpub"></a>
+  <a href="https://www.linkedin.com/in/joeljuliano"><img src="https://img.shields.io/badge/LinkedIn-Joel%20Juliano-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-- **Getaroom.com**: Team Lead; led the migration of a legacy Rails 2 application to Rails 3 with a distributed engineering team.
-- **VIPRE Security**: led macOS VIPRE Antivirus development and built forensic tools for botnet honeypots, penetration testing and malware analysis.
-- **DAZN**: architected payment microservices handling 10M+ daily transactions; built internal tooling used by 300+ engineers.
-- **Belastingdienst**: Cybersecurity Specialist working on data center operations, security policies, vulnerability management, secure code review and threat modeling, and identity, access and security on Linux and cloud-native platforms.
+## Featured project
 
-**Experience**
+### 🚀 [kdeps](https://kdeps.com), a declarative, git-native, YAML-based framework for deterministic AI agent workflows, with orchestration and air-gapped deployment
 
-- **Cybersecurity Specialist / System Engineer — Belastingdienst (Dutch Tax Administration)**, 2025–2026
-- Creator of [kdeps](https://kdeps.com), a declarative, git-native, YAML-based framework for deterministic AI agent workflows, with orchestration and air-gapped deployment, 2024–present
-- **Senior Software Engineer — DAZN Group**, 2019–2024: payment microservices handling 10M+ daily transactions; internal tooling used by 300+ engineers
-- Backend Software Engineer — Jexia B.V., 2018–2019
-- Senior Lead Software Engineer — ALTUS Digital Capital, 2016–2018
-- **Senior Software Engineer — VIPRE Security Group (ThreatTrack)**, 2013–2016: led macOS VIPRE Antivirus development
-- **Senior Software Engineer / Team Lead — Getaroom.com**, 2011–2012: led the legacy Rails 2 to Rails 3 migration
-- Earlier (2004–2016): Lead Technical Consultant, National & Alamo Car Rental Guam; Senior Software Engineer, 2XL Games; Software Engineer at Clinic IT New York, iProperty, 8Layer Technologies and InsyncHQ; Freelance and Unilox Industrial
+<p>
+  <a href="https://github.com/kdeps/kdeps"><img src="https://img.shields.io/github/stars/kdeps/kdeps?style=flat-square&label=kdeps%2Fkdeps&logo=github" alt="kdeps/kdeps stars"></a>
+  <img src="https://img.shields.io/github/languages/top/kdeps/kdeps?style=flat-square" alt="kdeps language">
+</p>
 
-Creator and maintainer of [kdeps](https://kdeps.com), a declarative, git-native, YAML-based framework for deterministic AI agent workflows, with orchestration and air-gapped deployment.
+## Projects
 
-**Links:** [kdeps.com](https://kdeps.com) · [Books on Leanpub](https://leanpub.com/u/jjuliano) · [LinkedIn](https://www.linkedin.com/in/joeljuliano)
+| Project | What it is |
+| --- | --- |
+| [kdeps/kdeps](https://github.com/kdeps/kdeps) | A declarative, git-native, YAML-based framework for deterministic AI agent workflows, with orchestration and air-gapped deployment |
+| [runner](https://github.com/jjuliano/runner) | A GitOps orchestration framework for shell scripts that turns complex scripts into team-manageable YAML files and runs them in dependency order |
+| [aifiles](https://github.com/jjuliano/aifiles) | A CLI that organizes and manages your files using AI |
+| [bato](https://github.com/jjuliano/bato) | A programming language in Filipino |
+| [markdown-ui](https://github.com/jjuliano/markdown-ui) | Write UI in Markdown syntax |
+| [kubernetes-for-all-scripts](https://github.com/jjuliano/kubernetes-for-all-scripts) | Companion scripts for the book *Kubernetes for All* |
+
+## Tech
+
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
+</p>
+
+## GitHub stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=jjuliano&show_icons=true&hide_border=true" alt="GitHub stats" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjuliano&layout=compact&hide_border=true" alt="Top languages" height="160">
+</p>
+
+## Books
+
+Author of 14 books on Leanpub: [leanpub.com/u/jjuliano](https://leanpub.com/u/jjuliano)
+
+## Background
+
+20+ years in Linux systems, infrastructure automation, cloud and security. Previously at DAZN, VIPRE, Getaroom, the Belastingdienst, Jexia and ALTUS.
