@@ -45,6 +45,7 @@
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=jjuliano&show_icons=true&hide_border=true" alt="GitHub stats" height="160">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjuliano&layout=compact&hide_border=true" alt="Top languages" height="160">
+  <a href="https://github.com/kdeps/kdeps"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdeps&repo=kdeps&hide_border=true" alt="kdeps (Go)" height="160"></a>
 </p>
 
 ## Books
